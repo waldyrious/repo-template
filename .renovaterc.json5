@@ -1,0 +1,14 @@
+{
+  // JSON Schema for this file. For a human-readable equivalent, see:
+  // https://docs.renovatebot.com/configuration-options
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+
+  extends: [
+    // Shared configuration for my repositories (schedule, merge strategy, automerge rules):
+    // https://github.com/waldyrious/.github/blob/main/renovate-preset.json5
+    "github>waldyrious/.github:renovate-preset.json5",
+  ],
+
+  // Add repository-specific settings below, such as custom managers for dependencies
+  // that Renovate doesn't find by itself: https://docs.renovatebot.com/modules/manager/regex/
+}
