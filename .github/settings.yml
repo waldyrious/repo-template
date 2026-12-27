@@ -42,6 +42,7 @@ branches:
         # They are matched by each job's `name:`, so rename them here too when renaming a job.
         contexts:
           - Ensure git branch has no merge commits
+          - Ensure PR approval by proposed members
       # Let repository admins bypass these rules, e.g. to merge their own changes to the files in CODEOWNERS,
       # since they can't approve their own pull requests
       enforce_admins: false
